@@ -1102,12 +1102,12 @@
     <div class="material-section">
       <!-- ===== 个人客户：借款人 ===== -->
       <div id="personal-borrower">
-        <div class="section-step collapsed" onclick="toggleSection(this)">
+        <div class="section-step" onclick="toggleSection(this)">
           <div class="step-circle">2</div>
           <span class="step-title-text">借款人</span>
           <span class="toggle-arrow">▼</span>
         </div>
-        <div class="borrower-form" style="display: none;">
+        <div class="borrower-form" style="">
           <div class="form-row">
             <label class="form-label"><span class="required">*</span>姓名</label>
             <input type="text" class="form-input" value="王建国" readonly="" style="background:#f5f5f5">
@@ -1117,7 +1117,11 @@
             <input type="text" class="form-input" value="13800138000" placeholder="实名认证手机号">
           </div>
           <div class="form-row">
-            <label class="form-label"><span class="required">*</span>居住地址</label>
+            <label class="form-label"><span class="required">*</span>居住位置</label>
+            <input type="text" class="form-input" placeholder="点击获取实时定位" onclick="this.value='河南省南阳市内乡县牧原养殖园区'" style="cursor:pointer">
+          </div>
+          <div class="form-row">
+            <label class="form-label"><span class="required">*</span>详细地址</label>
             <input type="text" class="form-input" placeholder="可收快递的详细地址">
           </div>
           <div class="form-row">
@@ -1131,16 +1135,16 @@
             </select>
           </div>
         </div>
-        <div class="material-header" style="margin: 12px 0px 8px; display: none;">
+        <div class="material-header" style="margin: 12px 0px 8px;">
           <span class="material-name">借款人材料 <span style="color:#ff4d4f;font-size:12px">必填</span></span>
           <span class="material-count">已上传附件 0 个</span>
         </div>
-        <div class="material-desc" style="display: none;">请上传：①身份证正反面 ②户口本（整本全拍） ③个人征信报告 ④银行卡正反面 ⑤个人账户流水（近一年，覆盖80%以上经营收支，可多账户） ⑥资产证明（房产证/不动产权证逐套、证券持仓/存款凭证、保证金缴纳凭证）</div>
-        <div class="file-row" style="display: none;"><span class="file-icon">📎</span><span class="file-row-name">借款人身份证正面.jpg</span><span class="file-row-action">预览</span><span class="file-row-action del">删除</span></div>
-        <div class="file-row" style="display: none;"><span class="file-icon">📎</span><span class="file-row-name">借款人身份证反面.jpg</span><span class="file-row-action">预览</span><span class="file-row-action del">删除</span></div>
-        <div class="btn-batch" style="display: none;">+ 批量上传附件（JPG/PNG/PDF，可多选）</div>
+        <div class="material-desc" style="">请上传：①身份证正反面 ②户口本（整本全拍） ③个人征信报告 ④银行卡正反面 ⑤个人账户流水（近一年，覆盖80%以上经营收支，可多账户） ⑥资产证明（房产证/不动产权证逐套、证券持仓/存款凭证、保证金缴纳凭证）</div>
+        <div class="file-row" style=""><span class="file-icon">📎</span><span class="file-row-name">借款人身份证正面.jpg</span><span class="file-row-action">预览</span><span class="file-row-action del">删除</span></div>
+        <div class="file-row" style=""><span class="file-icon">📎</span><span class="file-row-name">借款人身份证反面.jpg</span><span class="file-row-action">预览</span><span class="file-row-action del">删除</span></div>
+        <div class="btn-batch" style="">+ 批量上传附件（JPG/PNG/PDF，可多选）</div>
 
-        <div class="spouse-section show" id="spouse-section-apply" style="display: none;">
+        <div class="spouse-section show" id="spouse-section-apply" style="">
           <!-- 已婚：配偶资料 -->
           <div class="sub-card" id="spouse-married-apply" style="display: block;">
             <div class="sub-card-title">借款人配偶</div>
@@ -1651,7 +1655,7 @@
     <ul>
       <li>姓名：自动回填当前登录人实名，不可修改。</li>
       <li>手机号：需实名认证手机号，回填养户账号，支持编辑。</li>
-      <li>居住地址：可收快递的详细地址。</li>
+      <li>居住位置：必填，可定位。</li><li>详细地址：必填，输入框，提示可收快递的详细地址。</li>
       <li>婚姻状态：已婚/未婚/离异/丧偶。</li>
       <li>婚姻状态联动规则：
         <ul>
@@ -1772,7 +1776,8 @@
       <div style="background:#fafafa;border-radius:8px;padding:12px;margin-bottom:12px;font-size:13px;color:#666;line-height:2">
         <div>姓名：王建国</div>
         <div>手机号：138****1234</div>
-        <div>居住地址：河南省南阳市内乡县</div>
+        <div>居住位置：河南省南阳市内乡县</div>
+        <div>详细地址：牧原养殖园区A栋301室</div>
         <div>婚姻状态：已婚</div>
       </div>
       <div class="material-header" style="margin:10px 0 8px">
